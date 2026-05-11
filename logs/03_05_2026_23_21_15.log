@@ -1,0 +1,105 @@
+{"timestamp": "2026-03-05T17:52:06.553358Z", "level": "info", "event": "Initializing ApiKeyManager"}
+{"timestamp": "2026-03-05T17:52:06.553358Z", "level": "info", "event": "MISTRAL_API_KEY loaded successfully from environment"}
+{"path": "D:\\project\\research_and_analyst\\config\\configuration.yaml", "keys": ["llm", "embedding_model"], "timestamp": "2026-03-05T17:52:06.586071Z", "level": "info", "event": "Configuration loaded successfully"}
+{"config_keys": ["llm", "embedding_model"], "timestamp": "2026-03-05T17:52:06.603910Z", "level": "info", "event": "YAML configuration loaded successfully"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-05T17:52:06.603910Z", "level": "info", "event": "Loading LLM"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-05T17:52:06.741203Z", "level": "info", "event": "LLM loaded successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-05T17:52:06.815645Z", "level": "info", "event": "Building report generation graph"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-05T17:52:06.869051Z", "level": "info", "event": "Building Interview Graph workflow"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-05T17:52:07.087321Z", "level": "info", "event": "Interview Graph compiled successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-05T17:52:07.170644Z", "level": "info", "event": "Report generation graph built successfully"}
+{"module": "ReportService", "topic": "an ai enabled smart road traffic managment", "thread_id": "5c75e3da-c170-4108-a35a-4f916d089169", "timestamp": "2026-03-05T17:52:07.170644Z", "level": "info", "event": "Starting report pipeline"}
+{"module": "AutonomousReportGenerator", "topic": "an ai enabled smart road traffic managment", "timestamp": "2026-03-05T17:52:07.230707Z", "level": "info", "event": "Creating analyst personas"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "AutonomousReportGenerator", "count": 3, "timestamp": "2026-03-05T17:52:19.376181Z", "level": "info", "event": "Analysts created"}
+{"timestamp": "2026-03-05T17:52:44.774221Z", "level": "info", "event": "Initializing ApiKeyManager"}
+{"timestamp": "2026-03-05T17:52:44.774221Z", "level": "info", "event": "MISTRAL_API_KEY loaded successfully from environment"}
+{"path": "D:\\project\\research_and_analyst\\config\\configuration.yaml", "keys": ["llm", "embedding_model"], "timestamp": "2026-03-05T17:52:44.802321Z", "level": "info", "event": "Configuration loaded successfully"}
+{"config_keys": ["llm", "embedding_model"], "timestamp": "2026-03-05T17:52:44.889910Z", "level": "info", "event": "YAML configuration loaded successfully"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-05T17:52:44.889910Z", "level": "info", "event": "Loading LLM"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-05T17:52:44.970826Z", "level": "info", "event": "LLM loaded successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-05T17:52:45.069219Z", "level": "info", "event": "Building report generation graph"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-05T17:52:45.104605Z", "level": "info", "event": "Building Interview Graph workflow"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-05T17:52:45.233525Z", "level": "info", "event": "Interview Graph compiled successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-05T17:52:45.316505Z", "level": "info", "event": "Report generation graph built successfully"}
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+{"module": "ReportService", "thread_id": "5c75e3da-c170-4108-a35a-4f916d089169", "timestamp": "2026-03-05T17:52:45.382924Z", "level": "info", "event": "Feedback updated"}
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+{"module": "InterviewGraphBuilder", "analyst": "Dr. Elena Vasquez", "timestamp": "2026-03-05T17:52:45.735817Z", "level": "info", "event": "Generating analyst question"}
+{"module": "InterviewGraphBuilder", "analyst": "Rajesh Kumar", "timestamp": "2026-03-05T17:52:45.735817Z", "level": "info", "event": "Generating analyst question"}
+{"module": "InterviewGraphBuilder", "analyst": "Sophie Laurent", "timestamp": "2026-03-05T17:52:45.834089Z", "level": "info", "event": "Generating analyst question"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "question_preview": "**Introduction:**\n\nHello, Dr. Vasquez. I\u2019m Alex Carter, a policy analyst specializing in urban innovation. I\u2019ve been following your work on smart city technologies, particularly how AI can transform r", "timestamp": "2026-03-05T17:52:50.000919Z", "level": "info", "event": "Question generated successfully"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-05T17:52:50.075443Z", "level": "info", "event": "Generating search query from conversation"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "question_preview": "**Interviewer (Alex Carter, Transportation Technology Analyst):**\n\"Hello! I\u2019m Alex Carter, a transportation technology analyst focusing on AI-driven urban mobility solutions. It\u2019s great to have the op", "timestamp": "2026-03-05T17:52:50.177448Z", "level": "info", "event": "Question generated successfully"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-05T17:52:50.275253Z", "level": "info", "event": "Generating search query from conversation"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "question_preview": "**Introduction:**\n\nHello, I\u2019m Alex Carter, a research analyst focusing on sustainable urban development. I\u2019m particularly interested in how emerging technologies like AI can reshape our cities\u2014especia", "timestamp": "2026-03-05T17:52:50.490429Z", "level": "info", "event": "Question generated successfully"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-05T17:52:50.498705Z", "level": "info", "event": "Generating search query from conversation"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "query": "case studies or research on unintended consequences of AI in smart road traffic management, including examples where AI worsened traffic flow or created inequities in urban transportation systems", "timestamp": "2026-03-05T17:52:51.826128Z", "level": "info", "event": "Performing Tavily web search"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "query": "case studies or research on unintended environmental consequences of AI-enabled smart traffic management systems, including increased vehicle usage or emissions due to AI optimization, with specific examples and underlying causes", "timestamp": "2026-03-05T17:52:52.021752Z", "level": "info", "event": "Performing Tavily web search"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "query": "real-world challenges of deploying AI in smart road traffic management systems case studies OR examples of unexpected hurdles in AI traffic optimization simulations vs practice OR limitations of AI traffic flow models in urban environments with specific failure instances", "timestamp": "2026-03-05T17:52:52.143169Z", "level": "info", "event": "Performing Tavily web search"}
+{"module": "InterviewGraphBuilder", "result_count": 5, "timestamp": "2026-03-05T17:52:56.650803Z", "level": "info", "event": "Web search completed"}
+{"module": "InterviewGraphBuilder", "analyst": "Rajesh Kumar", "timestamp": "2026-03-05T17:52:56.651823Z", "level": "info", "event": "Generating expert answer"}
+{"module": "InterviewGraphBuilder", "result_count": 5, "timestamp": "2026-03-05T17:52:57.355517Z", "level": "info", "event": "Web search completed"}
+{"module": "InterviewGraphBuilder", "analyst": "Dr. Elena Vasquez", "timestamp": "2026-03-05T17:52:57.360680Z", "level": "info", "event": "Generating expert answer"}
+{"module": "InterviewGraphBuilder", "result_count": 5, "timestamp": "2026-03-05T17:52:58.989438Z", "level": "info", "event": "Web search completed"}
+{"module": "InterviewGraphBuilder", "analyst": "Sophie Laurent", "timestamp": "2026-03-05T17:52:58.997294Z", "level": "info", "event": "Generating expert answer"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "preview": "**Expert:**\n\nA counterintuitive challenge in deploying AI for real-time traffic management is the **trade-off between multi-modal prioritization and system efficiency**\u2014something that simulations ofte", "timestamp": "2026-03-05T17:53:08.309784Z", "level": "info", "event": "Expert answer generated successfully"}
+{"module": "InterviewGraphBuilder", "message_count": 3, "timestamp": "2026-03-05T17:53:08.332028Z", "level": "info", "event": "Interview transcript saved"}
+{"module": "InterviewGraphBuilder", "analyst": "Rajesh Kumar", "timestamp": "2026-03-05T17:53:08.337224Z", "level": "info", "event": "Generating report section"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "preview": "**Expert:**\n\nThank you for that thoughtful question, Sophie. It\u2019s a critical point\u2014while AI-enabled smart traffic management systems are designed to reduce emissions and improve efficiency, there *are", "timestamp": "2026-03-05T17:53:31.042651Z", "level": "info", "event": "Expert answer generated successfully"}
+{"module": "InterviewGraphBuilder", "message_count": 3, "timestamp": "2026-03-05T17:53:31.045224Z", "level": "info", "event": "Interview transcript saved"}
+{"module": "InterviewGraphBuilder", "analyst": "Sophie Laurent", "timestamp": "2026-03-05T17:53:31.062679Z", "level": "info", "event": "Generating report section"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "length": 6893, "timestamp": "2026-03-05T17:53:34.692874Z", "level": "info", "event": "Report section generated successfully"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "preview": "**Expert:**\n\nThank you for the thoughtful question, Dr. Vasquez. One of the most counterintuitive insights I\u2019ve encountered in my research is that **AI-driven traffic management systems can sometimes ", "timestamp": "2026-03-05T17:53:38.408904Z", "level": "info", "event": "Expert answer generated successfully"}
+{"module": "InterviewGraphBuilder", "message_count": 3, "timestamp": "2026-03-05T17:53:38.432519Z", "level": "info", "event": "Interview transcript saved"}
+{"module": "InterviewGraphBuilder", "analyst": "Dr. Elena Vasquez", "timestamp": "2026-03-05T17:53:38.448669Z", "level": "info", "event": "Generating report section"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "length": 9987, "timestamp": "2026-03-05T17:54:12.719124Z", "level": "info", "event": "Report section generated successfully"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "length": 8949, "timestamp": "2026-03-05T17:54:13.130066Z", "level": "info", "event": "Report section generated successfully"}
+{"module": "AutonomousReportGenerator", "topic": "an ai enabled smart road traffic managment", "timestamp": "2026-03-05T17:54:13.152696Z", "level": "info", "event": "Generating introduction"}
+{"module": "AutonomousReportGenerator", "topic": "an ai enabled smart road traffic managment", "timestamp": "2026-03-05T17:54:13.157515Z", "level": "info", "event": "Generating conclusion"}
+{"module": "AutonomousReportGenerator", "topic": "an ai enabled smart road traffic managment", "timestamp": "2026-03-05T17:54:13.158517Z", "level": "info", "event": "Writing report"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "AutonomousReportGenerator", "length": 1429, "timestamp": "2026-03-05T17:54:19.268692Z", "level": "info", "event": "Introduction generated"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "AutonomousReportGenerator", "length": 1596, "timestamp": "2026-03-05T17:54:20.399540Z", "level": "info", "event": "Conclusion generated"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-05T17:54:40.682108Z", "level": "info", "event": "Report written successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-05T17:54:40.685753Z", "level": "info", "event": "Finalizing report compilation"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-05T17:54:40.693808Z", "level": "info", "event": "Report finalized"}
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+{"module": "AutonomousReportGenerator", "topic": "an ai enabled smart road traffic managment", "format": "docx", "timestamp": "2026-03-05T17:54:40.755783Z", "level": "info", "event": "Saving report"}
+{"module": "AutonomousReportGenerator", "path": "D:\\project\\generated_report\\an_ai_enabled_smart_road_traffic_managment_20260305_232440\\an_ai_enabled_smart_road_traffic_managment_20260305_232440.docx", "timestamp": "2026-03-05T17:54:41.174223Z", "level": "info", "event": "Report saved successfully"}
+{"module": "AutonomousReportGenerator", "topic": "an ai enabled smart road traffic managment", "format": "pdf", "timestamp": "2026-03-05T17:54:41.192601Z", "level": "info", "event": "Saving report"}
+{"module": "AutonomousReportGenerator", "path": "D:\\project\\generated_report\\an_ai_enabled_smart_road_traffic_managment_20260305_232441\\an_ai_enabled_smart_road_traffic_managment_20260305_232441.pdf", "timestamp": "2026-03-05T17:54:41.343111Z", "level": "info", "event": "Centered PDF saved successfully"}
+{"module": "AutonomousReportGenerator", "path": "D:\\project\\generated_report\\an_ai_enabled_smart_road_traffic_managment_20260305_232441\\an_ai_enabled_smart_road_traffic_managment_20260305_232441.pdf", "timestamp": "2026-03-05T17:54:41.349792Z", "level": "info", "event": "Report saved successfully"}
+{"timestamp": "2026-03-05T17:54:48.799784Z", "level": "info", "event": "Initializing ApiKeyManager"}
+{"timestamp": "2026-03-05T17:54:48.799784Z", "level": "info", "event": "MISTRAL_API_KEY loaded successfully from environment"}
+{"path": "D:\\project\\research_and_analyst\\config\\configuration.yaml", "keys": ["llm", "embedding_model"], "timestamp": "2026-03-05T17:54:48.799784Z", "level": "info", "event": "Configuration loaded successfully"}
+{"config_keys": ["llm", "embedding_model"], "timestamp": "2026-03-05T17:54:48.809374Z", "level": "info", "event": "YAML configuration loaded successfully"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-05T17:54:48.809374Z", "level": "info", "event": "Loading LLM"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-05T17:54:48.821731Z", "level": "info", "event": "LLM loaded successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-05T17:54:48.827463Z", "level": "info", "event": "Building report generation graph"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-05T17:54:48.827463Z", "level": "info", "event": "Building Interview Graph workflow"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-05T17:54:48.895521Z", "level": "info", "event": "Interview Graph compiled successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-05T17:54:48.939269Z", "level": "info", "event": "Report generation graph built successfully"}

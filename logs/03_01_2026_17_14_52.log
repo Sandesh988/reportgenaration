@@ -1,0 +1,220 @@
+{"timestamp": "2026-03-01T11:45:07.201594Z", "level": "info", "event": "Initializing ApiKeyManager"}
+{"timestamp": "2026-03-01T11:45:07.203598Z", "level": "info", "event": "MISTRAL_API_KEY loaded successfully from environment"}
+{"path": "D:\\project\\research_and_analyst\\config\\configuration.yaml", "keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T11:45:07.211930Z", "level": "info", "event": "Configuration loaded successfully"}
+{"config_keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T11:45:07.214600Z", "level": "info", "event": "YAML configuration loaded successfully"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T11:45:07.217597Z", "level": "info", "event": "Loading LLM"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T11:45:07.333596Z", "level": "info", "event": "LLM loaded successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T11:45:07.338599Z", "level": "info", "event": "Building report generation graph"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T11:45:07.341596Z", "level": "info", "event": "Building Interview Graph workflow"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T11:45:07.424620Z", "level": "info", "event": "Interview Graph compiled successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T11:45:07.524600Z", "level": "info", "event": "Report generation graph built successfully"}
+{"module": "ReportService", "topic": "i want the report about the current generative ai", "thread_id": "ac2fae7f-66d8-4864-a28f-1ee736d5d029", "timestamp": "2026-03-01T11:45:07.525599Z", "level": "info", "event": "Starting report pipeline"}
+{"module": "AutonomousReportGenerator", "topic": "i want the report about the current generative ai", "timestamp": "2026-03-01T11:45:07.635621Z", "level": "info", "event": "Creating analyst personas"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "AutonomousReportGenerator", "count": 3, "timestamp": "2026-03-01T11:45:15.674659Z", "level": "info", "event": "Analysts created"}
+{"timestamp": "2026-03-01T11:45:39.730126Z", "level": "info", "event": "Initializing ApiKeyManager"}
+{"timestamp": "2026-03-01T11:45:39.731119Z", "level": "info", "event": "MISTRAL_API_KEY loaded successfully from environment"}
+{"path": "D:\\project\\research_and_analyst\\config\\configuration.yaml", "keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T11:45:39.737121Z", "level": "info", "event": "Configuration loaded successfully"}
+{"config_keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T11:45:39.754057Z", "level": "info", "event": "YAML configuration loaded successfully"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T11:45:39.755178Z", "level": "info", "event": "Loading LLM"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T11:45:39.844964Z", "level": "info", "event": "LLM loaded successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T11:45:39.853160Z", "level": "info", "event": "Building report generation graph"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T11:45:39.883154Z", "level": "info", "event": "Building Interview Graph workflow"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T11:45:40.104123Z", "level": "info", "event": "Interview Graph compiled successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T11:45:40.202789Z", "level": "info", "event": "Report generation graph built successfully"}
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+{"module": "ReportService", "thread_id": "ac2fae7f-66d8-4864-a28f-1ee736d5d029", "timestamp": "2026-03-01T11:45:40.285800Z", "level": "info", "event": "Feedback updated"}
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+{"module": "InterviewGraphBuilder", "analyst": "Dr. Elena Vasquez", "timestamp": "2026-03-01T11:45:40.475580Z", "level": "info", "event": "Generating analyst question"}
+{"module": "InterviewGraphBuilder", "analyst": "Rajesh Kumar", "timestamp": "2026-03-01T11:45:40.479844Z", "level": "info", "event": "Generating analyst question"}
+{"module": "InterviewGraphBuilder", "analyst": "Dr. Amina Chen", "timestamp": "2026-03-01T11:45:40.539574Z", "level": "info", "event": "Generating analyst question"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "question_preview": "**Introduction:**\nHello, Dr. Chen. I\u2019m Alex Carter, a technology analyst focusing on the practical and theoretical implications of AI advancements. I\u2019m particularly interested in understanding the *cu", "timestamp": "2026-03-01T11:45:49.325278Z", "level": "info", "event": "Question generated successfully"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T11:45:49.331241Z", "level": "info", "event": "Generating search query from conversation"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "question_preview": "**Introduction:**\n\nHello, Dr. Vasquez. I\u2019m Alex Carter, a research analyst focusing on the societal impacts of emerging technologies. I\u2019m currently working on a report about the current state of gener", "timestamp": "2026-03-01T11:45:49.398374Z", "level": "info", "event": "Question generated successfully"}
+{"module": "InterviewGraphBuilder", "question_preview": "**Introduction:**\n\nHello, I\u2019m Alex Carter, a fellow analyst focusing on emerging technologies and their market impact. I\u2019m particularly interested in understanding the current state of generative AI f", "timestamp": "2026-03-01T11:45:49.409245Z", "level": "info", "event": "Question generated successfully"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T11:45:49.430249Z", "level": "info", "event": "Generating search query from conversation"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T11:45:49.466247Z", "level": "info", "event": "Generating search query from conversation"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "query": "non-obvious societal impacts of generative AI beyond deepfakes and job displacement, including effects on trust in information, human creativity, and art perception with real-world examples", "timestamp": "2026-03-01T11:45:50.881521Z", "level": "info", "event": "Performing Tavily web search"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "query": "emerging niche applications of generative AI in 2024 beyond LLMs and image generation (e.g., drug discovery, legal tech, creative industries) with commercial viability and market disruption potential", "timestamp": "2026-03-01T11:45:51.017931Z", "level": "info", "event": "Performing Tavily web search"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "query": "current technical limitations and bottlenecks in generative AI 2024 site:arxiv.org OR site:mit.edu OR site:csail.mit.edu (e.g., reasoning trade-offs, long-term dependency flaws, model size constraints, hallucination mechanisms, or energy efficiency challenges)", "timestamp": "2026-03-01T11:45:51.457900Z", "level": "info", "event": "Performing Tavily web search"}
+{"module": "InterviewGraphBuilder", "result_count": 5, "timestamp": "2026-03-01T11:45:54.292226Z", "level": "info", "event": "Web search completed"}
+{"module": "InterviewGraphBuilder", "result_count": 5, "timestamp": "2026-03-01T11:45:54.301784Z", "level": "info", "event": "Web search completed"}
+{"module": "InterviewGraphBuilder", "analyst": "Dr. Elena Vasquez", "timestamp": "2026-03-01T11:45:54.307787Z", "level": "info", "event": "Generating expert answer"}
+{"module": "InterviewGraphBuilder", "analyst": "Rajesh Kumar", "timestamp": "2026-03-01T11:45:54.314788Z", "level": "info", "event": "Generating expert answer"}
+{"module": "InterviewGraphBuilder", "result_count": 5, "timestamp": "2026-03-01T11:45:56.323600Z", "level": "info", "event": "Web search completed"}
+{"module": "InterviewGraphBuilder", "analyst": "Dr. Amina Chen", "timestamp": "2026-03-01T11:45:56.335572Z", "level": "info", "event": "Generating expert answer"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "preview": "**Expert:**\n\nThank you for that thoughtful question, Alex. One of the most insidious and non-obvious ways generative AI is reshaping society is through the **erosion of epistemic trust**\u2014that is, our ", "timestamp": "2026-03-01T11:46:13.525813Z", "level": "info", "event": "Expert answer generated successfully"}
+{"module": "InterviewGraphBuilder", "message_count": 3, "timestamp": "2026-03-01T11:46:13.533813Z", "level": "info", "event": "Interview transcript saved"}
+{"module": "InterviewGraphBuilder", "analyst": "Dr. Elena Vasquez", "timestamp": "2026-03-01T11:46:13.544808Z", "level": "info", "event": "Generating report section"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "preview": "**Expert:**\n\nGenerative AI is indeed expanding far beyond the well-known applications like chatbots or image generation, and several niche areas are emerging as unexpected disruptors. Let me highlight", "timestamp": "2026-03-01T11:46:18.445004Z", "level": "info", "event": "Expert answer generated successfully"}
+{"module": "InterviewGraphBuilder", "message_count": 3, "timestamp": "2026-03-01T11:46:18.465033Z", "level": "info", "event": "Interview transcript saved"}
+{"module": "InterviewGraphBuilder", "analyst": "Rajesh Kumar", "timestamp": "2026-03-01T11:46:18.474036Z", "level": "info", "event": "Generating report section"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "preview": "**Expert:**\n\nThank you for the thoughtful question, Alex. One of the most *non-obvious* yet critical limitations in today\u2019s generative AI systems is the **inverse relationship between model generality", "timestamp": "2026-03-01T11:46:22.330362Z", "level": "info", "event": "Expert answer generated successfully"}
+{"module": "InterviewGraphBuilder", "message_count": 3, "timestamp": "2026-03-01T11:46:22.341367Z", "level": "info", "event": "Interview transcript saved"}
+{"module": "InterviewGraphBuilder", "analyst": "Dr. Amina Chen", "timestamp": "2026-03-01T11:46:22.359365Z", "level": "info", "event": "Generating report section"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "length": 7651, "timestamp": "2026-03-01T11:46:45.120597Z", "level": "info", "event": "Report section generated successfully"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "length": 9798, "timestamp": "2026-03-01T11:46:58.397165Z", "level": "info", "event": "Report section generated successfully"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "length": 9666, "timestamp": "2026-03-01T11:46:58.625860Z", "level": "info", "event": "Report section generated successfully"}
+{"module": "AutonomousReportGenerator", "topic": "i want the report about the current generative ai", "timestamp": "2026-03-01T11:46:59.277435Z", "level": "info", "event": "Generating conclusion"}
+{"module": "AutonomousReportGenerator", "topic": "i want the report about the current generative ai", "timestamp": "2026-03-01T11:46:59.279443Z", "level": "info", "event": "Generating introduction"}
+{"module": "AutonomousReportGenerator", "topic": "i want the report about the current generative ai", "timestamp": "2026-03-01T11:46:59.375303Z", "level": "info", "event": "Writing report"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "AutonomousReportGenerator", "length": 1068, "timestamp": "2026-03-01T11:47:04.881251Z", "level": "info", "event": "Conclusion generated"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "AutonomousReportGenerator", "length": 1383, "timestamp": "2026-03-01T11:47:05.909024Z", "level": "info", "event": "Introduction generated"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T11:47:24.724215Z", "level": "info", "event": "Report written successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T11:47:24.736348Z", "level": "info", "event": "Finalizing report compilation"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T11:47:24.738105Z", "level": "info", "event": "Report finalized"}
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+{"module": "AutonomousReportGenerator", "topic": "i want the report about the current generative ai", "format": "docx", "timestamp": "2026-03-01T11:47:24.757723Z", "level": "info", "event": "Saving report"}
+{"module": "AutonomousReportGenerator", "path": "D:\\project\\generated_report\\i_want_the_report_about_the_current_generative_ai_20260301_171724\\i_want_the_report_about_the_current_generative_ai_20260301_171724.docx", "timestamp": "2026-03-01T11:47:25.055871Z", "level": "info", "event": "Report saved successfully"}
+{"module": "AutonomousReportGenerator", "topic": "i want the report about the current generative ai", "format": "pdf", "timestamp": "2026-03-01T11:47:25.059597Z", "level": "info", "event": "Saving report"}
+{"module": "AutonomousReportGenerator", "path": "D:\\project\\generated_report\\i_want_the_report_about_the_current_generative_ai_20260301_171725\\i_want_the_report_about_the_current_generative_ai_20260301_171725.pdf", "timestamp": "2026-03-01T11:47:25.156798Z", "level": "info", "event": "Centered PDF saved successfully"}
+{"module": "AutonomousReportGenerator", "path": "D:\\project\\generated_report\\i_want_the_report_about_the_current_generative_ai_20260301_171725\\i_want_the_report_about_the_current_generative_ai_20260301_171725.pdf", "timestamp": "2026-03-01T11:47:25.163959Z", "level": "info", "event": "Report saved successfully"}
+{"timestamp": "2026-03-01T11:54:49.589364Z", "level": "info", "event": "Initializing ApiKeyManager"}
+{"timestamp": "2026-03-01T11:54:49.590365Z", "level": "info", "event": "MISTRAL_API_KEY loaded successfully from environment"}
+{"path": "D:\\project\\research_and_analyst\\config\\configuration.yaml", "keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T11:54:49.598467Z", "level": "info", "event": "Configuration loaded successfully"}
+{"config_keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T11:54:49.605465Z", "level": "info", "event": "YAML configuration loaded successfully"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T11:54:49.609467Z", "level": "info", "event": "Loading LLM"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T11:54:49.626936Z", "level": "info", "event": "LLM loaded successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T11:54:49.630936Z", "level": "info", "event": "Building report generation graph"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T11:54:49.637031Z", "level": "info", "event": "Building Interview Graph workflow"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T11:54:49.706888Z", "level": "info", "event": "Interview Graph compiled successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T11:54:49.748484Z", "level": "info", "event": "Report generation graph built successfully"}
+{"timestamp": "2026-03-01T12:08:01.127218Z", "level": "info", "event": "Initializing ApiKeyManager"}
+{"timestamp": "2026-03-01T12:08:01.135998Z", "level": "info", "event": "MISTRAL_API_KEY loaded successfully from environment"}
+{"path": "D:\\project\\research_and_analyst\\config\\configuration.yaml", "keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T12:08:01.153143Z", "level": "info", "event": "Configuration loaded successfully"}
+{"config_keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T12:08:01.179134Z", "level": "info", "event": "YAML configuration loaded successfully"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T12:08:01.195060Z", "level": "info", "event": "Loading LLM"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T12:08:01.242026Z", "level": "info", "event": "LLM loaded successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T12:08:01.245000Z", "level": "info", "event": "Building report generation graph"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T12:08:01.256018Z", "level": "info", "event": "Building Interview Graph workflow"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T12:08:01.338124Z", "level": "info", "event": "Interview Graph compiled successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T12:08:01.405125Z", "level": "info", "event": "Report generation graph built successfully"}
+{"module": "ReportService", "topic": "i want the report about the indian budget of 2026", "thread_id": "92d72233-c615-4a96-9088-fb34ab226a44", "timestamp": "2026-03-01T12:08:01.408155Z", "level": "info", "event": "Starting report pipeline"}
+{"module": "AutonomousReportGenerator", "topic": "i want the report about the indian budget of 2026", "timestamp": "2026-03-01T12:08:01.424145Z", "level": "info", "event": "Creating analyst personas"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "AutonomousReportGenerator", "count": 3, "timestamp": "2026-03-01T12:08:09.511185Z", "level": "info", "event": "Analysts created"}
+{"timestamp": "2026-03-01T12:08:42.859252Z", "level": "info", "event": "Initializing ApiKeyManager"}
+{"timestamp": "2026-03-01T12:08:42.861913Z", "level": "info", "event": "MISTRAL_API_KEY loaded successfully from environment"}
+{"path": "D:\\project\\research_and_analyst\\config\\configuration.yaml", "keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T12:08:42.887258Z", "level": "info", "event": "Configuration loaded successfully"}
+{"config_keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T12:08:42.892251Z", "level": "info", "event": "YAML configuration loaded successfully"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T12:08:42.894258Z", "level": "info", "event": "Loading LLM"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T12:08:42.901253Z", "level": "info", "event": "LLM loaded successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T12:08:42.921259Z", "level": "info", "event": "Building report generation graph"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T12:08:42.929268Z", "level": "info", "event": "Building Interview Graph workflow"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T12:08:43.043258Z", "level": "info", "event": "Interview Graph compiled successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T12:08:43.135275Z", "level": "info", "event": "Report generation graph built successfully"}
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+{"module": "ReportService", "thread_id": "92d72233-c615-4a96-9088-fb34ab226a44", "timestamp": "2026-03-01T12:08:43.159252Z", "level": "info", "event": "Feedback updated"}
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+{"module": "InterviewGraphBuilder", "analyst": "Dr. Arvind Subramanian", "timestamp": "2026-03-01T12:08:43.291252Z", "level": "info", "event": "Generating analyst question"}
+{"module": "InterviewGraphBuilder", "analyst": "Ms. Nisha Kapoor", "timestamp": "2026-03-01T12:08:43.293249Z", "level": "info", "event": "Generating analyst question"}
+{"module": "InterviewGraphBuilder", "analyst": "Mr. Rahul Bajoria", "timestamp": "2026-03-01T12:08:43.296273Z", "level": "info", "event": "Generating analyst question"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "question_preview": "**Introduction:**\n\nHello, Dr. Subramanian\u2014I\u2019m Alex Carter, a policy analyst focusing on emerging market fiscal strategies. I\u2019m particularly interested in unpacking the nuances of India\u2019s 2026 budget, ", "timestamp": "2026-03-01T12:08:48.722686Z", "level": "info", "event": "Question generated successfully"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T12:08:48.727690Z", "level": "info", "event": "Generating search query from conversation"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "question_preview": "**Introduction:**\nHello, I\u2019m Arjun Mehta, a policy analyst focusing on social sector reforms and economic equity. I\u2019m particularly interested in understanding the nuances of the 2026 Indian Budget thr", "timestamp": "2026-03-01T12:08:48.890932Z", "level": "info", "event": "Question generated successfully"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T12:08:48.897687Z", "level": "info", "event": "Generating search query from conversation"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "question_preview": "**Introduction:**\n\nHello, I\u2019m Alex Carter, a financial analyst specializing in emerging markets. I\u2019m here to discuss the Indian Budget of 2026 with you, Expert. Given your role as a Managing Director ", "timestamp": "2026-03-01T12:08:49.248686Z", "level": "info", "event": "Question generated successfully"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T12:08:49.252898Z", "level": "info", "event": "Generating search query from conversation"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "query": "Indian Union Budget 2026 key trade-offs fiscal expansion vs prudence analysis specific examples subsidy cuts capital expenditure tax reforms signaling mechanisms debt sustainability structural reforms expert insights", "timestamp": "2026-03-01T12:08:50.494618Z", "level": "info", "event": "Performing Tavily web search"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "query": "Indian Union Budget 2026 welfare scheme allocations and reforms analysis, focus on Public Distribution System (PDS) changes, marginalized communities impact, innovative approaches in social sector programs, and critiques of budgetary trade-offs in 2026", "timestamp": "2026-03-01T12:08:50.930700Z", "level": "info", "event": "Performing Tavily web search"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "query": "Indian Budget 2026 key fiscal strategies for global investors site:gov.in OR site:rbi.org.in OR site:worldbank.org OR site:imf.org OR site:barclays.com OR site:reuters.com OR site:bloomberg.com OR site:economictimes.indiatimes.com - 'overview' - 'summary' - 'highlights' AND (tax reform OR sectoral incentives OR capital expenditure OR capital gains tax OR semiconductor manufacturing OR FDI policy OR infrastructure spending OR digital economy OR green energy investments)", "timestamp": "2026-03-01T12:08:52.936966Z", "level": "info", "event": "Performing Tavily web search"}
+{"module": "InterviewGraphBuilder", "result_count": 5, "timestamp": "2026-03-01T12:08:53.415111Z", "level": "info", "event": "Web search completed"}
+{"module": "InterviewGraphBuilder", "analyst": "Dr. Arvind Subramanian", "timestamp": "2026-03-01T12:08:53.419127Z", "level": "info", "event": "Generating expert answer"}
+{"module": "InterviewGraphBuilder", "result_count": 5, "timestamp": "2026-03-01T12:08:53.984138Z", "level": "info", "event": "Web search completed"}
+{"module": "InterviewGraphBuilder", "analyst": "Ms. Nisha Kapoor", "timestamp": "2026-03-01T12:08:53.987141Z", "level": "info", "event": "Generating expert answer"}
+{"module": "InterviewGraphBuilder", "result_count": 81, "timestamp": "2026-03-01T12:08:54.081311Z", "level": "info", "event": "Web search completed"}
+{"module": "InterviewGraphBuilder", "analyst": "Mr. Rahul Bajoria", "timestamp": "2026-03-01T12:08:54.090306Z", "level": "info", "event": "Generating expert answer"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "preview": "**Expert:**\n\nThank you for the question, Rahul. Based on the fragmented context provided\u2014though it appears to reference a **Client Error (400)** related to an API or data retrieval issue\u2014I can only in", "timestamp": "2026-03-01T12:09:19.151983Z", "level": "info", "event": "Expert answer generated successfully"}
+{"module": "InterviewGraphBuilder", "message_count": 3, "timestamp": "2026-03-01T12:09:19.178031Z", "level": "info", "event": "Interview transcript saved"}
+{"module": "InterviewGraphBuilder", "analyst": "Mr. Rahul Bajoria", "timestamp": "2026-03-01T12:09:19.184953Z", "level": "info", "event": "Generating report section"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "preview": "**Expert:**\n\nThank you, Alex. The 2026 budget is indeed a fascinating study in calibrated trade-offs, and one of the most counterintuitive moves lies in its **subsidy rationalization coupled with targ", "timestamp": "2026-03-01T12:09:29.389740Z", "level": "info", "event": "Expert answer generated successfully"}
+{"module": "InterviewGraphBuilder", "message_count": 3, "timestamp": "2026-03-01T12:09:29.393469Z", "level": "info", "event": "Interview transcript saved"}
+{"module": "InterviewGraphBuilder", "analyst": "Dr. Arvind Subramanian", "timestamp": "2026-03-01T12:09:29.395470Z", "level": "info", "event": "Generating report section"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "preview": "**Expert:**\n\nThe 2026 Indian Budget presents a mixed picture when it comes to welfare schemes, particularly for marginalized communities. Let\u2019s break this down into key areas where the budget either i", "timestamp": "2026-03-01T12:09:33.174257Z", "level": "info", "event": "Expert answer generated successfully"}
+{"module": "InterviewGraphBuilder", "message_count": 3, "timestamp": "2026-03-01T12:09:33.180254Z", "level": "info", "event": "Interview transcript saved"}
+{"module": "InterviewGraphBuilder", "analyst": "Ms. Nisha Kapoor", "timestamp": "2026-03-01T12:09:33.183257Z", "level": "info", "event": "Generating report section"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "length": 6490, "timestamp": "2026-03-01T12:09:46.634253Z", "level": "info", "event": "Report section generated successfully"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "length": 8527, "timestamp": "2026-03-01T12:10:07.056694Z", "level": "info", "event": "Report section generated successfully"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "InterviewGraphBuilder", "length": 8708, "timestamp": "2026-03-01T12:10:13.373295Z", "level": "info", "event": "Report section generated successfully"}
+{"module": "AutonomousReportGenerator", "topic": "i want the report about the indian budget of 2026", "timestamp": "2026-03-01T12:10:13.379093Z", "level": "info", "event": "Generating conclusion"}
+{"module": "AutonomousReportGenerator", "topic": "i want the report about the indian budget of 2026", "timestamp": "2026-03-01T12:10:13.379093Z", "level": "info", "event": "Generating introduction"}
+{"module": "AutonomousReportGenerator", "topic": "i want the report about the indian budget of 2026", "timestamp": "2026-03-01T12:10:13.380094Z", "level": "info", "event": "Writing report"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "AutonomousReportGenerator", "length": 1299, "timestamp": "2026-03-01T12:10:19.973213Z", "level": "info", "event": "Introduction generated"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "AutonomousReportGenerator", "length": 1831, "timestamp": "2026-03-01T12:10:22.018786Z", "level": "info", "event": "Conclusion generated"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T12:10:50.181983Z", "level": "info", "event": "Report written successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T12:10:50.184985Z", "level": "info", "event": "Finalizing report compilation"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T12:10:50.186986Z", "level": "info", "event": "Report finalized"}
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+Deserializing unregistered type research_and_analyst.schemas.models.Analyst from checkpoint. This will be blocked in a future version. Add to allowed_msgpack_modules to silence: [('research_and_analyst.schemas.models', 'Analyst')]
+{"module": "AutonomousReportGenerator", "topic": "i want the report about the indian budget of 2026", "format": "docx", "timestamp": "2026-03-01T12:10:50.197988Z", "level": "info", "event": "Saving report"}
+{"module": "AutonomousReportGenerator", "path": "D:\\project\\generated_report\\i_want_the_report_about_the_indian_budget_of_2026_20260301_174050\\i_want_the_report_about_the_indian_budget_of_2026_20260301_174050.docx", "timestamp": "2026-03-01T12:10:50.419373Z", "level": "info", "event": "Report saved successfully"}
+{"module": "AutonomousReportGenerator", "topic": "i want the report about the indian budget of 2026", "format": "pdf", "timestamp": "2026-03-01T12:10:50.421453Z", "level": "info", "event": "Saving report"}
+{"module": "AutonomousReportGenerator", "path": "D:\\project\\generated_report\\i_want_the_report_about_the_indian_budget_of_2026_20260301_174050\\i_want_the_report_about_the_indian_budget_of_2026_20260301_174050.pdf", "timestamp": "2026-03-01T12:10:50.529454Z", "level": "info", "event": "Centered PDF saved successfully"}
+{"module": "AutonomousReportGenerator", "path": "D:\\project\\generated_report\\i_want_the_report_about_the_indian_budget_of_2026_20260301_174050\\i_want_the_report_about_the_indian_budget_of_2026_20260301_174050.pdf", "timestamp": "2026-03-01T12:10:50.532731Z", "level": "info", "event": "Report saved successfully"}
+{"timestamp": "2026-03-01T12:17:55.561244Z", "level": "info", "event": "Initializing ApiKeyManager"}
+{"timestamp": "2026-03-01T12:17:55.563235Z", "level": "info", "event": "MISTRAL_API_KEY loaded successfully from environment"}
+{"path": "D:\\project\\research_and_analyst\\config\\configuration.yaml", "keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T12:17:55.570301Z", "level": "info", "event": "Configuration loaded successfully"}
+{"config_keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T12:17:55.579416Z", "level": "info", "event": "YAML configuration loaded successfully"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T12:17:55.588797Z", "level": "info", "event": "Loading LLM"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T12:17:55.596148Z", "level": "info", "event": "LLM loaded successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T12:17:55.598150Z", "level": "info", "event": "Building report generation graph"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T12:17:55.601163Z", "level": "info", "event": "Building Interview Graph workflow"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T12:17:55.654338Z", "level": "info", "event": "Interview Graph compiled successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T12:17:55.686349Z", "level": "info", "event": "Report generation graph built successfully"}
+{"timestamp": "2026-03-01T12:18:27.932765Z", "level": "info", "event": "Initializing ApiKeyManager"}
+{"timestamp": "2026-03-01T12:18:27.933755Z", "level": "info", "event": "MISTRAL_API_KEY loaded successfully from environment"}
+{"path": "D:\\project\\research_and_analyst\\config\\configuration.yaml", "keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T12:18:27.939759Z", "level": "info", "event": "Configuration loaded successfully"}
+{"config_keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T12:18:27.940761Z", "level": "info", "event": "YAML configuration loaded successfully"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T12:18:27.942988Z", "level": "info", "event": "Loading LLM"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T12:18:27.947753Z", "level": "info", "event": "LLM loaded successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T12:18:27.963755Z", "level": "info", "event": "Building report generation graph"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T12:18:27.965754Z", "level": "info", "event": "Building Interview Graph workflow"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T12:18:28.008756Z", "level": "info", "event": "Interview Graph compiled successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T12:18:28.046753Z", "level": "info", "event": "Report generation graph built successfully"}

@@ -1,0 +1,10 @@
+llm:
+  mistral:
+    provider: "mistral"
+    model_name: "mistral-large-latest"
+    temperature: 0
+    max_output_tokens: 2048
+
+embedding_model:
+  provider: "huggingface"
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"

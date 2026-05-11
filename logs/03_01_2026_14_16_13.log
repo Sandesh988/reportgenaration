@@ -1,0 +1,2 @@
+{"path": "D:\\project\\research_and_analyst\\config\\configuration.yaml", "keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T08:46:13.971428Z", "level": "info", "event": "Configuration loaded successfully"}
+{"timestamp": "2026-03-01T08:46:13.975429Z", "level": "info", "event": "ConfigLoader test run completed successfully"}

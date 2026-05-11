@@ -1,0 +1,2 @@
+{"path": "D:\\project\\research_and_analyst\\config\\configuration.yaml", "keys": ["llm"], "timestamp": "2026-02-27T07:44:21.856530Z", "level": "info", "event": "Configuration loaded successfully"}
+{"timestamp": "2026-02-27T07:44:21.894819Z", "level": "info", "event": "ConfigLoader test run completed successfully"}

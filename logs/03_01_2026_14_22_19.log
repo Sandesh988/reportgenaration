@@ -1,0 +1,14 @@
+{"timestamp": "2026-03-01T08:52:19.531715Z", "level": "info", "event": "Initializing ApiKeyManager"}
+{"timestamp": "2026-03-01T08:52:19.532712Z", "level": "info", "event": "MISTRAL_API_KEY loaded successfully from environment"}
+{"path": "D:\\project\\research_and_analyst\\config\\configuration.yaml", "keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T08:52:19.534714Z", "level": "info", "event": "Configuration loaded successfully"}
+{"config_keys": ["llm", "embedding_model"], "timestamp": "2026-03-01T08:52:19.535712Z", "level": "info", "event": "YAML configuration loaded successfully"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T08:52:19.536718Z", "level": "info", "event": "Loading LLM"}
+{"provider": "mistral", "model": "mistral-large-latest", "timestamp": "2026-03-01T08:52:19.724781Z", "level": "info", "event": "LLM loaded successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T08:52:19.728776Z", "level": "info", "event": "Building report generation graph"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T08:52:19.730778Z", "level": "info", "event": "Building Interview Graph workflow"}
+{"module": "InterviewGraphBuilder", "timestamp": "2026-03-01T08:52:19.764779Z", "level": "info", "event": "Interview Graph compiled successfully"}
+{"module": "AutonomousReportGenerator", "timestamp": "2026-03-01T08:52:19.794775Z", "level": "info", "event": "Report generation graph built successfully"}
+{"module": "AutonomousReportGenerator", "topic": "Impact of LLMs over the Future of Jobs?", "timestamp": "2026-03-01T08:52:19.795775Z", "level": "info", "event": "Starting report generation pipeline"}
+{"module": "AutonomousReportGenerator", "topic": "Impact of LLMs over the Future of Jobs?", "timestamp": "2026-03-01T08:52:19.800782Z", "level": "info", "event": "Creating analyst personas"}
+HTTP Request: POST https://api.mistral.ai/v1/chat/completions "HTTP/1.1 200 OK"
+{"module": "AutonomousReportGenerator", "count": 3, "timestamp": "2026-03-01T08:52:30.038931Z", "level": "info", "event": "Analysts created"}
